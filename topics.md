@@ -2952,6 +2952,9 @@
 
 ## emoji 
 
+- [nataliakeniganti/Wimoji](https://github.com/nataliakeniganti/Wimoji) - Wimoji is a professional, production-ready vector emoji library featuring **2,264 crisp SVG specimens** sharing a normalized 32×32 coordinate grid. Built for product teams, designers, and developers w
+- [MonadABXY/mona-font](https://github.com/MonadABXY/mona-font) - 
+- [maximusmaximus/xeroemoji](https://github.com/maximusmaximus/xeroemoji) - Xero Emoji — 3,963 Unicode 18.0 emoji as SVG + PNG. Artwork CC BY 4.0 (free commercial use with credit). Font: CC BY-NC / commercial. Book: https://xeroemoji.grok.me/book · Emojipedia: https://emojipe
 - [open-emojify/emojify](https://github.com/open-emojify/emojify) - Emojify is a customizable emoji trail javascript library that follows your mouse cursor, embedding playfulness and personality into any webpage.
 - [RebeccaRGB/emojifont-touhou](https://github.com/RebeccaRGB/emojifont-touhou) - Touhou Katsujishotai (Touhou Character Emoji Font) v1.0 for Mac OS X, Firefox, Photoshop, Windows 10
 - [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) - Open source emojis for designers, developers and everyone else!
@@ -3163,6 +3166,7 @@
 
 ## flutter 
 
+- [tinypinglite/sakuramedia](https://github.com/tinypinglite/sakuramedia) - 自建 JAV 媒体库 jav刮削、 jav管理、女优/影片订阅、qBittorrent/115/光鸭；多端播放；NAS/Docker 部署。Self-hosted JAV media library with metadata scraping, subscriptions, auto-download and playback. Flutter + Docker.
 - [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) - Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 - [NekoSurf/NekoSurf](https://github.com/NekoSurf/NekoSurf) - 🍀 4chan image board viewer for iOS and Android, written in Flutter
 - [petlyh/JS-Dict](https://github.com/petlyh/JS-Dict) - Japanese-English dictionary app powered by Jisho.org.
@@ -3284,6 +3288,7 @@
 
 ## font 
 
+- [MonadABXY/mona-font](https://github.com/MonadABXY/mona-font) - 
 - [gkurt/tegaki](https://github.com/gkurt/tegaki) - Handwriting animation for the web. Supports any font or text.
 - [TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font) - 开源的泛拉丁与泛中日韩像素字体，黑体风格
 - [orioncactus/pretendard](https://github.com/orioncactus/pretendard) - 어느 플랫폼에서든 사용할 수 있는 system-ui 대체 글꼴 | A system-ui alternative font for all cross-platform
@@ -7064,6 +7069,8 @@
 
 ## others 
 
+- [seemoo-lab/AirGuard](https://github.com/seemoo-lab/AirGuard) - Protect yourself from being tracked 🌍 by AirTags 🏷 and Find My accessories 📍
+- [ScholarXIV/OpenScholarXIV](https://github.com/ScholarXIV/OpenScholarXIV) - OpenScholarXIV is an open-source, aesthetic, minimal and AI powered app that allows users to search, read, bookmark, share, download and view summaries of academic papers from the arXiv repository.
 - [mrxenginner/reVC](https://github.com/mrxenginner/reVC) - Reverse engineering the classic GTA Vice City game
 - [rNeomy/reader-view](https://github.com/rNeomy/reader-view) - Access Firefox's built in reader view from right click context menu
 - [rfandango/hakuX](https://github.com/rfandango/hakuX) - xbox emulator for Android
@@ -9634,6 +9641,7 @@
 
 ## self-hosted 
 
+- [tinypinglite/sakuramedia](https://github.com/tinypinglite/sakuramedia) - 自建 JAV 媒体库 jav刮削、 jav管理、女优/影片订阅、qBittorrent/115/光鸭；多端播放；NAS/Docker 部署。Self-hosted JAV media library with metadata scraping, subscriptions, auto-download and playback. Flutter + Docker.
 - [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) - Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
 - [navidrome/navidrome](https://github.com/navidrome/navidrome) - 🎧 Your Personal Streaming Service
 - [jeffvli/feishin](https://github.com/jeffvli/feishin) - A modern self-hosted music player.
